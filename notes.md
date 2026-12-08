@@ -9,3 +9,5 @@
 - Built a mobile-first frontend with job cards, city filtering and title/company search using `data/jobs.json`.
 - Preserved the original tests and dataset; did not remove supplied functionality.
 - Avoided unnecessary frontend frameworks and kept the frontend lightweight with HTML, CSS and JavaScript.
+
+----------end-----------------
