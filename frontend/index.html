@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find fresher jobs and entry-level opportunities in India.">
+    <title>Pehla Kadam | Find Your First Job</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a class="brand" href="#">pehla<span>kadam.</span></a>
+        <span class="nav-label">Your first step starts here.</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">OPPORTUNITIES FOR FRESHERS</span>
+                <h1>Your career starts<br>with one <span>opportunity.</span></h1>
+                <p>Discover entry-level jobs and internships from companies across India.</p>
+
+                <div class="search-panel">
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search job titles or companies..."
+                    >
+
+                    <select id="cityFilter">
+                        <option value="">All cities</option>
+                    </select>
+
+                    <button id="clearBtn" type="button">Clear</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="feed-section">
+            <div class="feed-heading">
+                <div>
+                    <span class="eyebrow">EXPLORE OPPORTUNITIES</span>
+                    <h2>Jobs worth starting with.</h2>
+                </div>
+                <span id="jobCount" class="job-count">Loading jobs...</span>
+            </div>
+
+            <div id="jobList" class="job-grid"></div>
+
+            <div id="emptyState" class="empty-state" hidden>
+                <h3>No matching jobs found.</h3>
+                <p>Try another search term or city.</p>
+            </div>
+
+            <p id="errorMessage" class="error-message" hidden>
+                Unable to load jobs. Please refresh the page.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Pehla Kadam. Your next chapter starts here.</p>
+        <p>Job listings are fictional demo data.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
